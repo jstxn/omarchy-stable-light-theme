@@ -1,0 +1,39 @@
+# Stable Light
+# From the Stable brand board v0.1 and UI color roles, on a tan ground
+# (Haven's depth, Oat's hue): Ink text, Paddock primary. Status colors (Succeeded, Running,
+# Needs approval, Failed, Queued) map onto green, blue, yellow, red, muted;
+# Saddle is orange. Cyan, magenta and the bright row are derived to match.
+
+mode = "light"
+
+accent = "#2F451E"                   # Paddock (Primary)
+selection = "#D9E0CA"                # Selection, Stable green tint
+muted = "#7F8473"                    # Stone, lifted for comments and line numbers
+
+background = "#F1E7D9"               # Haven's depth at Oat's warmer hue (brand Oat is #FCF3E7)
+dark_background = "#EADECF"          # chrome
+darker_background = "#E6D9C8"        # chrome active
+lighter_background = "#F8F1E9"       # Panel, a step lighter than the ground
+
+foreground = "#182012"               # Ink
+dark_foreground = "#5F6656"          # Stone (secondary text)
+light_foreground = "#2F451E"         # Paddock
+bright_foreground = "#121A0D"        # Night
+
+red = "#A3361F"                      # Failed
+yellow = "#8A5A10"                   # Needs approval
+orange = "#9C5326"                   # Saddle
+green = "#3F6A2A"                    # Succeeded
+cyan = "#2B6A63"
+blue = "#2D5F8A"                     # Running
+magenta = "#7A4467"
+brown = "#6E3B1A"
+
+bright_red = "#B5412A"
+bright_yellow = "#905C06"
+bright_green = "#56723D"             # Moss
+bright_cyan = "#2F726A"
+bright_blue = "#386C9A"
+bright_magenta = "#8A4F78"
+
+hyprland_inactive_border = "rgb(E3D6C0)"   # Line
